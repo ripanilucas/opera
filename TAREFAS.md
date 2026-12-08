@@ -26,10 +26,6 @@ Formato: plugin Obsidian Tasks, `- [ ] nome #frente 📅 AAAA-MM-DD [ClickUp](ur
 
 - [ ] Reconectar Miro #robert [ClickUp](https://app.clickup.com/t/1dfkggwr164)
 
-### Orquestra · Operação / Inbox · Focus To-Do
-
-- [ ] Decidir as demais propostas da Orquestra (fusão COMEX no Nawfal, Inbox Closer na Friday, Muse 14 dias, congelar Otto/Wardu, piloto VERSO) #orquestra [ClickUp](https://app.clickup.com/t/1dfkggwr166)
-
 ## Concluídas recentes
 
-Nenhuma tarefa do Lucas fechada no ClickUp nos últimos 7 dias.
+- [x] Decidir as demais propostas da Orquestra (fusão COMEX no Nawfal, Inbox Closer na Friday, Muse 14 dias, congelar Otto/Wardu, piloto VERSO) #orquestra [ClickUp](https://app.clickup.com/t/1dfkggwr166)
