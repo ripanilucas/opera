@@ -1,0 +1,32 @@
+---
+tipo: pessoa
+status: ativo
+organizacao: "[[CGV]]"
+relacao: "Comprador (buy side) no deal Tirolez × CGV."
+tags: [pessoa, comex]
+atualizado: 2026-12-08
+---
+# Giuseppe Farelo
+
+**Quem é:** Da CGV (Crestline Global Ventures), importadora na Colômbia.
+**Relação com o Lucas:** Comprador (buy side) no deal Tirolez × CGV.
+**Frentes:** [[COMEX-DVCA]]
+**Organização:** [[CGV]]
+
+## Contexto
+- 19/11: contraproposta de preços; o Paulo respondeu pedindo volumes.
+- 24/11: respondeu que está fechando os volumes por produto do primeiro contêiner misto.
+- 07/12: depois da call, pediu fichas técnicas de ~18 produtos Tirolez e preço e ficha do Creme de Leite.
+- O rascunho de resposta do Lucas ainda promete o creme de leite, que a Tirolez disse não servir para exportação (validade curta).
+
+## Fios abertos
+- [ ] Lucas enviar a resposta corrigida, sem creme de leite (ClickUp, vence 08/12).
+
+## Histórico
+- 2026-10-29 · [[2026-10-29 Tirolez e CGV]]
+- 2026-12-07 · [[2026-12-07 Tirolez + CGV alinhamento]]
+
+## Fontes
+- Conversa do Nawfal (19/11 a 07/12)
+- Inbox Closer (07/12)
+- frentes/COMEX-DVCA.md
