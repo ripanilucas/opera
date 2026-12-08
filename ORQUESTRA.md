@@ -24,7 +24,7 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 
 | Nome | Frente | Dono | Conectores | Rotinas | Última atividade | Custo por mês | Status proposto |
 |---|---|---|---|---|---|---|---|
-| OG (Chief of Staff) | Transversal | Lucas | Gmail, Drive, ClickUp, X, GitHub, Origin, Hostinger, ElevenLabs, Higgsfield, Finance | 4: Jornal de hoje, Gravações novas, Cartas de investidores, Ritual da manhã (1 pausada) | 08/12 | ? (dentro do Grok Bot) | Manter |
+| OG (Chief of Staff) | Transversal | Lucas | Gmail, Drive, ClickUp, X, GitHub, Origin, Hostinger, ElevenLabs, Higgsfield, Finance | 4 ativas: Jornal de hoje, Gravações novas, Cartas de investidores, Espelho ClickUp ↔ Obsidian; Ritual da manhã pausada (passou ao Muse em 08/12) | 08/12 | ? (dentro do Grok Bot) | Manter |
 | Friday | Transversal (agenda, Verso M365) | OG | Calendar, Outlook, Outlook Calendar, OneDrive, Teams, Calendly, Trello, Monday (só leitura) | Briefing diário, Cobrança diária, ClickUp sem próxima atividade, Monday sem contraparte, reuniões antes e depois (snapshot de 26/11) | 08/12 (rastro local) | ? (dentro do Grok Bot) | Manter e absorver o Inbox Closer |
 | Nawfal | COMEX/DVCA | OG | ClickUp, Gmail, Drive, Hostinger, X | Nenhuma conhecida | 26/10 (rastro local) | ? (dentro do Grok Bot) | Manter como único dono do COMEX |
 | COMEX Growth | COMEX/DVCA | Nawfal | Nenhum registrado | Nenhuma conhecida | 07/09 (rastro local) | ? (dentro do Grok Bot) | Fundir com Nawfal (já absorvido em 10/10) e arquivar |
@@ -52,7 +52,7 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 | Grok Bot / Cursor Premium | Todas (plataforma dos bots) | Lucas | Todos os conectores | Hospeda todas as rotinas | 08/12: 8,4% do limite semanal (reset sex 11/12) | ? (sem recibo) | Manter como plataforma única de bots |
 | Claude Business (Team) | Verso, VWM e Apuama | Lucas | Nenhum | Nenhuma | ? (sem medidor de uso) | Pago pela empresa | Manter: pago pela empresa; só manter o mapa de quem usa |
 | Claude Pro (pessoal) | Pessoal | Lucas | Nenhum | Nenhuma | Fora de uso desde 19/11 | R$ 0 (cancelado; nunca entrou no total pessoal) | Cancelado (confirmado por Lucas em 08/12) |
-| Muse (Meta) | ? | Lucas | Nenhum conhecido | Nenhuma | Adicionado em 08/12 | ? | Decidir em 14 dias: um uso próprio ou fora |
+| Muse (Meta) | Transversal (deals, rascunhos, agenda; Lucas chama de Waldemar) | Lucas | Outlook Mail (padrão), Outlook Calendar, Google Calendar, GitHub (opera), Instagram, WhatsApp (só leitura) | Ritual da manhã 8h (dono desde 08/12); preparação de eventos 7h | 08/12 (frente [[Muse]]) | ? | Em teste; dono do Ritual da manhã |
 | Gemini (API, Google AI Studio) | Transcrição de gravações | OG | Chave de API no script (sem conector) | Gravações novas (toda hora, dom a sex) | Ligado em 01/12 | ? (por uso, sem medidor) | Manter (substituiu o ElevenLabs na transcrição) |
 | Google AI Plus 2 TB | Pessoal e Drive | Lucas | Drive | Nenhuma | Renovado em 18/11 | R$ 49,99 (mais R$ 22,99 de YouTube Premium) | Manter (armazenamento do Drive) |
 | ElevenLabs Creator | BAMBINI (voz) | OG | ElevenLabs | Nenhuma (transcrição proibida desde 01/12) | 120.941 de 121.000 caracteres (08/12) | R$ 119,99 (renova 13/12) | Manter só para BAMBINI; não subir de plano |

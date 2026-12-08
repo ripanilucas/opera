@@ -4,6 +4,7 @@ Log de decisões, sempre com data. Mais recente no topo. Cada decisão nova entr
 
 ## 08/12/2026
 
+- **Ritual da manhã passa para o Muse** (decisão do Lucas em 08/12): 8h, cartão com o terço do dia no Spotify e Grim Mindset no YouTube; a rotina do OG fica pausada para não duplicar. Ver [[Muse]] e [[ritual-da-manha]].
 - **Decisões da Page Opera concluídas** (todas menos a 7, Muse). Decisão 2 executada: a triagem de e-mail passou do Inbox Closer para a Friday (rotina "Triagem de e-mail (9h e 14h)") e o Inbox Closer foi arquivado. Oggy e Otto reativados pelo Lucas; VERSO congelado. Ver [[ORQUESTRA]] e [[Friday]].
 - **Frente Família (Oggy · App Villa Ripani) congelada e descongelada no mesmo dia** por pedido do Lucas, retomando as rotinas "Fechamento Casa Ripani" e "Varredura YouTube Casa Ripani". Ver [[Familia]].
 - **Inbox Closer fundido na Friday** (decisão 2 da Page Opera, decisão do Lucas em 08/12). A Friday assume a triagem de e-mail: dias úteis, ~9h e ~14h, no Gmail e no Outlook da Verso, deixando rascunhos de resposta. Nada é enviado sem aprovação do Lucas. Ver [[Friday]].
