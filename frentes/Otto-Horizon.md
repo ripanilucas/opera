@@ -1,6 +1,6 @@
 # Otto · Horizon (EUA + Itália/Europa)
 
-**Bot dono:** Otto · Congelado (antes Otto · The Dreamer). Congelado em 08/12/2026 (decisão 8 da [[ORQUESTRA]]), até haver demanda do Lucas.
+**Bot dono:** Otto · The Dreamer. Congelado e reativado pelo Lucas no mesmo dia, 08/12/2026 (12h08). Ativo.
 
 **Conectores usados:** Gmail, Drive (do OG). Miro: conexão encerrada pelo provedor em 07/12, precisa religar.
 
@@ -10,7 +10,7 @@
 - Critérios: piso US$ 10 mil/mês, 3 vagas por destino, salário mensal ao lado do anual. Custo base da família: R$ 36.238/mês.
 - Board Miro "Horizon · US + EU": https://miro.com/app/board/uXjVEKppy5w=/ (23 itens, última leitura 30/11). Quadro Vistos ainda vazio.
 - Gmail 30/11–07/12: nenhum alerta de vaga, recrutador ou entrevista.
-- Rotina "Fup semanal Horizon US+EU" pausada em 08/12.
+- Rotina "Fup semanal Horizon US+EU" ativa (segundas ~9h); pausada e retomada em 08/12.
 
 ## Viagens e milhas (mesmo bot)
 
@@ -19,9 +19,9 @@
 - Natal (23/12–13/01, 5 pessoas), referências: Roma ITA direto R$ 24.287; Miami AA direto R$ 27.413; Orlando 1 parada R$ 19.238 / direto R$ 39.567. Último visto 07–08/12: Roma R$ 25.493, Miami R$ 36.131, Orlando 1 parada R$ 23.942. Sem queda verificada.
 - Orlando pós-Ano Novo direto (prazo 31/01/2027): R$ 64–76 mil para 5; melhor achado 14/01–03/02 LATAM R$ 45.524.
 - Milhas: Orlando a partir de ~42 mil LATAM por trecho (alvo ≤50 mil), Lucas avisado em 27/11.
-- Rotinas de viagem (Natal, Orlando pós-NY, Radar LATAM Pass): aguardando o Lucas dizer se pausa também.
+- Rotinas de viagem ativas: Alerta Natal (dias úteis ~9h), Orlando pós-Ano Novo (dias úteis ~9h, até 31/01/2027), Radar LATAM Pass (dias úteis ~10h).
 
-## Próximos passos (quando descongelar)
+## Próximos passos
 
 - Lucas: confirmar cidadania da Larissa e transcrição da Francesca.
 - Preencher o quadro Vistos com fontes oficiais (USCIS, governo italiano).
