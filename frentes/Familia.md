@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Oggy]]"
+tags: [frente, familia]
+atualizado: 2026-12-08
+---
 # Família
 
 **Bot dono:** Oggy · App Villa Ripani (antes Waldemar). Ativo de novo desde 08/12/2026 12h08 por pedido do Lucas (foi congelado e descongelado no mesmo dia).
@@ -44,3 +51,6 @@
 - OK do Lucas para o go-live da antessala.
 - Aplicar o favicon quando chegar.
 - Jornal de dezembro em 01/01/2027.
+
+## Ligações
+[[Area - Familia]] · [[Larissa Ripani]] · [[Mauro Ripani]] · [[Luigi Ripani]] · [[Pessoas/README|Pessoas]] · [[HOME]]

@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Robert]]"
+tags: [frente, blackboar]
+atualizado: 2026-12-08
+---
 # BlackBoar (Dominus)
 
 **Bot dono:** Robert · BlackBoar.
@@ -15,3 +22,6 @@
 - [ ] Reconectar Miro #robert
 - [ ] Definir nome final, registrar domínio e subir landing simples com e-mail no domínio (pré-requisito dos créditos de startup)
 - [ ] Decidir CNPJ do Dominus (novo ou existente) antes de qualquer aplicação de créditos
+
+## Ligações
+[[IA - Miro]] · [[Area - Saude]] · [[Threads e ideias salvas]] · [[HOME]]

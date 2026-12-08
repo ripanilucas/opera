@@ -1,7 +1,7 @@
 ---
 tipo: area
 status: ativa
-dono: "[[IA - Friday]]"
+dono: "[[IA - OG]]"
 tags: [area, carreira, verso]
 atualizado: 2026-12-08
 ---

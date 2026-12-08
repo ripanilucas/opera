@@ -9,7 +9,7 @@ Responsabilidades contínuas, sem data de fim (diferente das [[frentes/Verso|fre
 
 | Área | Bot dono |
 |---|---|
-| [[Area - Carreira e Verso]] | [[IA - Friday]] |
+| [[Area - Carreira e Verso]] | [[IA - OG]] (agenda: [[IA - Friday]]) |
 | [[Area - Familia]] | [[IA - Oggy]] |
 | [[Area - Financas pessoais]] | [[IA - Jim]] |
 | [[Area - Juridico pessoal]] | [[IA - Jim]] |

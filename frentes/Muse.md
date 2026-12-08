@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Muse]]"
+tags: [frente, muse]
+atualizado: 2026-12-08
+---
 # Muse (Meta)
 
 Assistente pessoal do Lucas Ripani no chat. O Lucas chama este agente de Waldemar.
@@ -44,3 +51,6 @@ Assistente pessoal do Lucas Ripani no chat. O Lucas chama este agente de Waldema
 - Tarefas ficam no ClickUp, que é a fonte; o [[TAREFAS]] é só o espelho.
 - Nunca coloco segredos aqui: nada de senhas, tokens, chaves de API ou credenciais.
 - Nada externo sai sem aprovação do Lucas.
+
+## Ligações
+[[Area - Fe e rotina]] · [[ritual-da-manha]] · [[protocolo-segundo-cerebro]] · [[HOME]]

@@ -2,6 +2,8 @@
 
 Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído abaixo.
 
+Uma nota por bot ou ferramenta, com o que faz e como escreve no opera: [[Ferramentas-IA/README|Ferramentas de IA]].
+
 > [!note] Leitura rápida
 > O dinheiro está nas ferramentas, não nos bots: os bots rodam dentro do Grok Bot e o custo próprio de cada um é zero. Os cortes certos são o agentes.chat, o Claude Pro pessoal e o Pierre Pro. O Claude Business é pago pela empresa e fica fora do custo pessoal do Lucas.
 

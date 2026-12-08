@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Hermano]]"
+tags: [frente, ggx]
+atualizado: 2026-12-08
+---
 # GGX
 
 **Bot dono:** Hermano (GGX).
@@ -9,3 +16,6 @@
 ## Próximos passos
 
 - a preencher
+
+## Ligações
+[[GGX Securitizadora]] · [[Securitizadora Lei 14430]] · [[Eduardo Guarnieri Junior]] · [[Caroline Guarnieri]] · [[HOME]]

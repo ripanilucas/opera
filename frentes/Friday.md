@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Friday]]"
+tags: [frente, friday]
+atualizado: 2026-12-08
+---
 # Friday · Focus + Substraction
 
 **Bot dono:** Friday, secretária e organizadora transversal do Lucas (agenda, caixas de entrada, organização de tarefas e briefings). Não é dona de frente (COMEX, MONEY, GGX, BAMBINI, DataVerso).
@@ -44,3 +51,6 @@
 
 - Colocar em pé a rotina de triagem de e-mail herdada do Inbox Closer (dias úteis, ~9h e ~14h; rascunhos, sem envio).
 - Registrar no ClickUp as datas de início do pipeline e as decisões das reuniões de 07/12 quando o Lucas responder.
+
+## Ligações
+[[Area - Carreira e Verso]] · [[Reunioes/README|Reuniões]] · [[Diario/README|Diário]] · [[HOME]]

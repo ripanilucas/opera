@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Nawfal]]"
+tags: [frente, comex-dvca]
+atualizado: 2026-12-08
+---
 # COMEX / DVCA
 
 **Bot dono:** Nawfal (único dono do COMEX desde 10/10).
@@ -16,3 +23,6 @@
 
 - [ ] Enviar resposta corrigida ao Giuseppe Farelo (CGV) sem creme de leite 📅 2026-12-08 #comex
 - Decidir a fusão dos 4 bots COMEX no Nawfal.
+
+## Ligações
+[[DVCA Participações]] · [[COMEX playbook]] · [[Tirolez]] · [[CGV]] · [[Gerber Agri]] · [[AvaTrade]] · [[Câmaras de comércio]] · [[2026-12-07 Tirolez + CGV alinhamento]] · [[2026-12-04 Call Trading Brasil]] · [[HOME]]

@@ -15,7 +15,7 @@ atualizado: 2026-12-08
 ### Dinheiro primeiro
 - [ ] **Definir fee no FIDC PegCard** · [[Verso]] · [[PegCard]] + [[Sublime]] + [[Iron Capital]] · dataroom recebido em 07/12, faltam itens 4 e 5 · ver [[2026-12-07 PegCard + Sublime]]
 - [ ] **Enviar a resposta corrigida ao [[Giuseppe Farelo]] (CGV) sem creme de leite** · [[COMEX-DVCA]] · [[Tirolez]] × [[CGV]] · ver [[2026-12-07 Tirolez + CGV alinhamento]]
-- [ ] **Datas de início do pipeline MONEY**: 93 deals abertos sem data; os 8 mais avançados: [[Clara Rosemblatt]] (proposta enviada 07/12), [[Giovanni Fiorentino]] (NDA da Wealth pendente), [[Luciano Sessim]], Tools for Commons, Quando, Artico Capital, [[Mario Sessim]], [[Iggor Ramos]] · [[Friday]]
+- [ ] **Datas de início do pipeline MONEY**: 93 deals abertos sem data; os 8 mais avançados: [[Clara Rosemblatt]] (proposta enviada 07/12), [[Giovanni Fiorentino]] (NDA da Wealth pendente), [[Luciano Sessim]], [[Tools for Commons]], [[Quando]], [[Artico Capital]], [[Mario Sessim]], [[Iggor Ramos]] · [[Friday]]
 - [ ] **Visita à gestora com [[José Luiz]]** (janela 14–17/12, a confirmar no WhatsApp) · [[2026-11-25 José Luiz]]
 
 ### Prazos pessoais
@@ -54,7 +54,8 @@ atualizado: 2026-12-08
 [[Area - Familia]] · [[Area - Financas pessoais]] · [[Area - Saude]] · [[Area - Casa]] · [[Area - Carreira e Verso]] · [[Area - Fe e rotina]] · [[Area - Juridico pessoal]] · [[Area - Viagens e mudanca]]
 
 ## Pessoas-chave
-- **Família:** [[Larissa Ripani]] · [[Vittorio Ripani]] · [[Donatella Ripani]] · [[Francesca Ripani]] · [[Mauro Ripani]] · [[Elaine Ripani]] · [[Waldemar Ripani]]
+- **Eu:** [[Lucas Ripani]]
+- **Família:** [[Larissa Ripani]] · [[Vittorio Ripani]] · [[Donatella Ripani]] · [[Francesca Ripani]] · [[Mauro Ripani]] · [[Elaine (mãe do Lucas)|Elaine]] · [[Waldemar Ripani]]
 - **Verso:** [[Alexandre Masini]] · [[Karen Varro]] · [[Thais Maiochi]] · [[Gabriel Lopes]] · [[Vinicius Watanabe]] · [[Fernando Todorovic]] · [[Matheus Santiago]] · [[Gustavo Celotto]] · [[Duda]]
 - **Clientes e deals:** [[José Luiz]] · [[Clara Rosemblatt]] · [[Giovanni Fiorentino]] · [[Jefferson Santos]] · [[Rogério Carvalho]] · [[Kauê Kzan Teixeira]] · [[Juliana Bonfá]]
 - **COMEX:** [[Giuseppe Farelo]] · [[Paulo Hegg]] · [[Anderson Gerber Aguiar]] · [[Vinicius Cavalcanti]] · [[Marcelo Bolognesi]]
@@ -67,7 +68,7 @@ atualizado: 2026-12-08
 - Todas: [[Reunioes/README|Reuniões]]
 
 ## Conhecimento
-[[Recursos/README|Recursos]]: [[Credito estruturado e FIDCs]] · [[Securitizadora Lei 14430]] · [[Offshore e estrutura internacional]] · [[Sucessao e planejamento patrimonial]] · [[COMEX playbook]] · [[Custo da carteira e fee-based]] · [[Licoes de vendas]] · [[Palestras Patria Summit 2026]] · [[Vita Partners Day 2026]] · [[Threads e ideias salvas]]
+[[Recursos/README|Recursos]]: [[Credito estruturado e FIDCs]] · [[Securitizadora Lei 14430]] · [[Offshore e estrutura internacional]] · [[Sucessao e planejamento patrimonial]] · [[COMEX playbook]] · [[Custo da carteira e fee-based]] · [[Licoes de vendas]] · [[Palestras Patria Summit 2026]] · [[Vita Partners Day 2026]] · [[Cartas de investidores]] · [[Fe e espiritualidade]] · [[Threads e ideias salvas]]
 
 ## Tarefas abertas no Obsidian (espelho do ClickUp)
 ```tasks
@@ -75,6 +76,16 @@ not done
 path includes TAREFAS
 group by heading
 ```
+
+## Fios abertos em pessoas, empresas e reuniões
+```tasks
+not done
+(path includes Pessoas) OR (path includes Organizacoes) OR (path includes Reunioes) OR (path includes Areas)
+group by filename
+```
+
+## Caixa de entrada
+[[00-Inbox/README|00-Inbox]] · [[2026-12-08 Pendencias de triagem]] · respostas de IAs de fora em `00-Inbox/IA-externas/`
 
 ## Como as IAs alimentam isto
 - Bots do Grok Bot: [[protocolo-segundo-cerebro]] (Diário, Decisões, Pessoas, Reuniões, frente).

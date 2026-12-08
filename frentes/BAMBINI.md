@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - BAMBINI]]"
+tags: [frente, bambini]
+atualizado: 2026-12-08
+---
 # BAMBINI
 
 **Bot dono:** BAMBINI.
@@ -12,3 +19,6 @@
 ## Próximos passos
 
 - a preencher
+
+## Ligações
+[[IA - ElevenLabs]] · [[IA - Higgsfield]] · [[Area - Familia]] · [[Luigi Ripani]] · [[HOME]]

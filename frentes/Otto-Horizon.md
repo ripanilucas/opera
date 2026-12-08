@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - Otto]]"
+tags: [frente, otto-horizon]
+atualizado: 2026-12-08
+---
 # Otto · Horizon (EUA + Itália/Europa)
 
 **Bot dono:** Otto · The Dreamer. Congelado e reativado pelo Lucas no mesmo dia, 08/12/2026 (12h08). Ativo.
@@ -26,3 +33,6 @@
 - Lucas: confirmar cidadania da Larissa e transcrição da Francesca.
 - Preencher o quadro Vistos com fontes oficiais (USCIS, governo italiano).
 - Shortlist de vagas sob pedido.
+
+## Ligações
+[[Area - Viagens e mudanca]] · [[LATAM Pass]] · [[Offshore e estrutura internacional]] · [[HOME]]

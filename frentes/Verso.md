@@ -1,3 +1,10 @@
+---
+tipo: frente
+status: ativa
+bot: "[[IA - OG]]"
+tags: [frente, verso]
+atualizado: 2026-12-08
+---
 # Verso
 
 **Bot dono:** OG (Chief of Staff). Bots ligados: Friday (agenda e Verso M365), VERSO (DataVerso, piloto de dados e KPIs), Content Engine (posts para X e LinkedIn), Inbox Closer (caixas de e-mail).
@@ -14,3 +21,6 @@
 
 - [ ] Definir fee no FIDC PegCard #verso
 - Decidir go ou no-go do piloto VERSO.
+
+## Ligações
+[[Verso Capital]] · [[Area - Carreira e Verso]] · [[Credito estruturado e FIDCs]] · [[Custo da carteira e fee-based]] · [[Licoes de vendas]] · [[2026-11-26 DataVerso Round 3]] · [[2026-12-07 PegCard + Sublime]] · [[2026-11-25 José Luiz]] · [[HOME]]
