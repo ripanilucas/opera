@@ -1,0 +1,11 @@
+# Decisões
+
+Log de decisões, sempre com data. Mais recente no topo. Cada decisão nova entra aqui com a data e, se houver, o link da frente.
+
+## 08/12/2026
+
+- **Mapa da Orquestra criado.** Page "Orquestra" com 20 bots e 18 ferramentas, e 8 decisões de corte ou fusão. Ver [[ORQUESTRA]].
+- **agentes.chat cancelado** pelo Lucas. O plano Personal segue ativo até 23/12 e não renova. Economia de R$ 179,88 por mês.
+- **Claude Pro pessoal cancelado**, confirmado pelo Lucas.
+- **Claude Business conta como custo da empresa** (Verso, VWM e Apuama), fora do custo pessoal do Lucas.
+- **Repositório `opera` no GitHub + Obsidian adotados como memória compartilhada** de todos os agentes e ferramentas. O ClickUp não pegou para o Lucas como ferramenta de tarefas; o [[TAREFAS]] deste repositório é a proposta de lista oficial, pendente do OK dele.
