@@ -11,7 +11,7 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 - **Claude Pro (pessoal)**: cancelado, confirmado pelo Lucas em 08/12.
 - **Claude Business (Team)**: pago pela empresa (Verso, VWM e Apuama), fora do custo pessoal do Lucas.
 - **Pierre Pro (CloudWalk)**: cancelar o teste até 13/12. Depois de 14/12 vira cobrança de R$ 38,99 por mês.
-- **Waldemar**: agora se chama **Wardu · App Villa Ripani**.
+- **Waldemar**: agora se chama **Oggy · App Villa Ripani**.
 
 ## Custo pessoal do Lucas
 
@@ -40,7 +40,7 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 | VERSO (DataVerso) | Verso (dados e KPIs) | Friday | Outlook, OneDrive, Teams | Nenhuma confirmada | 16/11 (rastro local) | ? (dentro do Grok Bot) | Decidir go ou no-go do piloto |
 | Scavenger | Transversal (cotações e contatos) | OG | ClickUp, Gmail, Drive (via OG) | Sob demanda | ? (sem rastro local) | ? (dentro do Grok Bot) | Manter (só roda quando chamado) |
 | Otto · The Dreamer | Pessoal (carreira EUA e Europa) | OG | Gmail, Drive | Nenhuma conhecida | ? (sem rastro local) | ? (dentro do Grok Bot) | Decidir: congelar até haver demanda |
-| Wardu · App Villa Ripani (antes Waldemar) | Família (app de vídeos Villa Ripani) | OG | GitHub, Drive, Gmail | Nenhuma conhecida | 28/09 (rastro local) | ? (dentro do Grok Bot) | Decidir: travado sem ID do canal e repositório |
+| Oggy · App Villa Ripani (antes Waldemar/Oggy) | Família (app de vídeos Villa Ripani) | OG | GitHub, Drive, Gmail | Nenhuma conhecida | 28/09 (rastro local) | ? (dentro do Grok Bot) | Decidir: travado sem ID do canal e repositório |
 | MoneyMaker (Arquivado) | MONEY (M&A e distressed) | OG | Nenhum | Nenhuma (a última foi apagada em 14/09) | 13/10 (rastro local) | R$ 0 | Já arquivado. Frente MONEY segue sem dono ativo |
 | Advogado (Arquivado) | Pessoal (jurídico) | Jim | Nenhum | Nenhuma | Arquivado em 31/10 | R$ 0 | Já arquivado e fundido no Jim |
 | Chief of Staff (Arquivado) | Transversal | OG | Nenhum | Brief diário 4 projetos, 7h todo dia (snapshot de set; confirmar se foi apagada) | Arquivado em 06/11 | R$ 0 | Já arquivado. Conferir e apagar a rotina remanescente |
@@ -72,14 +72,14 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 
 | # | Decisão | Motivo em uma linha | Economia por mês | Situação |
 |---|---|---|---|---|
-| 1 | Fundir COMEX Growth, Copy, Site e Launch no Nawfal e arquivar os quatro | O Nawfal já absorveu as quatro funções desde 10/10 e nenhum dos quatro tem rastro depois de setembro. | R$ 0 direto; sai 4 itens da lista | Pendente |
-| 2 | Fundir o Inbox Closer na Friday | A Friday já é dona das caixas de entrada e do Outlook; dois bots triando o mesmo e-mail duplicam alerta. | R$ 0 direto; sai 1 bot | Pendente |
+| 1 | Fundir COMEX Growth, Copy, Site e Launch no Nawfal e arquivar os quatro | O Nawfal já absorveu as quatro funções desde 10/10 e nenhum dos quatro tem rastro depois de setembro. | R$ 0 direto; sai 4 itens da lista | Feito (08/12): Growth, Copy e Site arquivados; Launch inacessível ao OG |
+| 2 | Fundir o Inbox Closer na Friday | A Friday já é dona das caixas de entrada e do Outlook; dois bots triando o mesmo e-mail duplicam alerta. | R$ 0 direto; sai 1 bot | Em andamento (08/12): aguardando a Friday assumir a triagem |
 | 3 | Claude Business é da empresa: fora do custo pessoal; só manter o mapa de quem usa | A conta é da Verso, VWM e Apuama, não do Lucas. | R$ 0 (pago pela empresa) | Feito (08/12) |
 | 4 | Cancelar o agentes.chat Personal | Lucas cancelou em 08/12; o plano segue ativo até 23/12 e não renova. | R$ 179,88 garantido | Feito (08/12) |
 | 5 | Claude Pro pessoal cancelado | Lucas confirmou o cancelamento em 08/12. | R$ 0 | Feito (08/12) |
-| 6 | Cancelar o teste do Pierre Pro até 13/12 | O Jim já cuida de finanças pessoais; o teste vira cobrança de R$ 38,99 em 14/12. | R$ 38,99 | Pendente |
-| 7 | Dar 14 dias ao Muse (Meta): um uso que o Grok Bot não cobre, senão fica fora | Sobrepõe chat e agentes já cobertos por Grok Bot e Gemini; custo ainda desconhecido. | ? | Pendente |
-| 8 | Congelar Otto e Wardu · App Villa Ripani, decidir o piloto da VERSO e apagar a rotina do Chief of Staff arquivado | Sem demanda recente: Wardu travado, Otto sem rastro, piloto de 7 dias sem go ou no-go desde 16/11, e o Brief diário antigo pode ainda estar rodando todo dia, inclusive sábado. | R$ 0 direto; menos ruído | Pendente |
+| 6 | Cancelar o teste do Pierre Pro até 13/12 | O Jim já cuida de finanças pessoais; o teste vira cobrança de R$ 38,99 em 14/12. | R$ 38,99 | Aprovado (08/12): Lucas cancela no app até 13/12 |
+| 7 | Dar 14 dias ao Muse (Meta): um uso que o Grok Bot não cobre, senão fica fora | Sobrepõe chat e agentes já cobertos por Grok Bot e Gemini; custo ainda desconhecido. | ? | Fora por ora (08/12, decisão do Lucas) |
+| 8 | Congelar Otto e Oggy · App Villa Ripani, decidir o piloto da VERSO e apagar a rotina do Chief of Staff arquivado | Sem demanda recente: Oggy travado, Otto sem rastro, piloto de 7 dias sem go ou no-go desde 16/11, e o Brief diário antigo pode ainda estar rodando todo dia, inclusive sábado. | R$ 0 direto; menos ruído | Feito (08/12): VERSO congelado (no-go por ora); Otto e Oggy reativados pelo Lucas; rotinas do Chief of Staff arquivado pausadas |
 
 ## Sobreposições
 
@@ -100,11 +100,11 @@ Regra do Lucas: conector sem dono é do OG.
 
 | Conector | Dono | Quem usa | Estado |
 |---|---|---|---|
-| Gmail | OG | Friday, Hermano, Inbox Closer, Jim, Nawfal, Otto, Wardu | Conectado |
+| Gmail | OG | Friday, Hermano, Inbox Closer, Jim, Nawfal, Otto, Oggy | Conectado |
 | Google Drive | OG | Todos os bots de frente | Conectado |
 | ClickUp | OG | Todos (hub de tarefas, fonte) | Conectado |
 | X | OG | Nawfal, Content Engine | Conectado |
-| GitHub e Origin | OG | Wardu | Conectado |
+| GitHub e Origin | OG | Oggy | Conectado |
 | Hostinger (9 serviços) | OG | Nawfal | Conectado |
 | ElevenLabs | OG | BAMBINI | Conectado |
 | Higgsfield | OG | BAMBINI | Conectado |
