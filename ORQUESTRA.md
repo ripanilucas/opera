@@ -102,7 +102,7 @@ Regra do Lucas: conector sem dono é do OG.
 |---|---|---|---|
 | Gmail | OG | Friday, Hermano, Inbox Closer, Jim, Nawfal, Otto, Wardu | Conectado |
 | Google Drive | OG | Todos os bots de frente | Conectado |
-| ClickUp | OG | Todos (legado de tarefas) | Conectado |
+| ClickUp | OG | Todos (hub de tarefas, fonte) | Conectado |
 | X | OG | Nawfal, Content Engine | Conectado |
 | GitHub e Origin | OG | Wardu | Conectado |
 | Hostinger (9 serviços) | OG | Nawfal | Conectado |

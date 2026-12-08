@@ -4,6 +4,7 @@ Log de decisões, sempre com data. Mais recente no topo. Cada decisão nova entr
 
 ## 08/12/2026
 
+- **ClickUp volta a ser o hub de tarefas** (decisão do Lucas em 08/12). O ClickUp (workspace 90171510839) é a fonte das tarefas; o [[TAREFAS]] deste repositório é o espelho sincronizado no Obsidian, com as mesmas informações. O Focus To-Do deixa de ser o fluxo de tarefas, e o [[TAREFAS]] deixa de ser a lista oficial. As 5 tarefas abertas do [[TAREFAS]] foram migradas para o ClickUp, atribuídas ao Lucas.
 - **Mapa da Orquestra criado.** Page "Orquestra" com 20 bots e 18 ferramentas, e 8 decisões de corte ou fusão. Ver [[ORQUESTRA]].
 - **agentes.chat cancelado** pelo Lucas. O plano Personal segue ativo até 23/12 e não renova. Economia de R$ 179,88 por mês.
 - **Claude Pro pessoal cancelado**, confirmado pelo Lucas.

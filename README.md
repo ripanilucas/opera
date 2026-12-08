@@ -8,7 +8,7 @@ Este repositório é privado no GitHub. O Lucas abre a mesma pasta como vault no
 
 - [[ORQUESTRA]]: registro de todos os bots e ferramentas, com frente, dono, conectores, rotinas, custo e status.
 - [[DECISOES]]: log de decisões, com data.
-- [[TAREFAS]]: lista de tarefas (proposta, aguardando o OK do Lucas).
+- [[TAREFAS]]: espelho no Obsidian das tarefas do Lucas no ClickUp (o ClickUp é a fonte).
 - `frentes/`: um arquivo por frente.
   - [[Verso]]
   - [[VWM]]
@@ -28,7 +28,7 @@ Este repositório é privado no GitHub. O Lucas abre a mesma pasta como vault no
 2. **O OG (Chief of Staff) consolida uma vez por semana**: revisa as frentes, atualiza o [[ORQUESTRA]] e registra o que mudou.
 3. **Decisões vão para o [[DECISOES]]**, sempre com data.
 4. **Nunca coloque segredos aqui**: nada de senhas, tokens, chaves de API ou credenciais.
-5. **As tarefas ficam no [[TAREFAS]]**. É uma proposta pendente do OK do Lucas. O ClickUp fica como arquivo legado.
+5. **As tarefas ficam no ClickUp**, que é a fonte. O [[TAREFAS]] é o espelho sincronizado no Obsidian.
 6. **Nada externo sai sem aprovação do Lucas.**
 
 ## Para outros agentes e ferramentas
