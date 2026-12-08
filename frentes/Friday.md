@@ -23,9 +23,10 @@ atualizado: 2026-12-08
 - **Acompanhamento do pedido Obsidian**: segundas, 9h20. Sem retorno até 07/12.
 - **Compromissos sem contraparte no monday**: pausada.
 
-### Em andamento
+### Triagem de e-mail (ativa desde 08/12)
 
-- Absorção da triagem de e-mail do Inbox Closer (decisão 2 da Page Opera, 08/12). Nova rotina de triagem nos dias úteis, ~9h e ~14h (Gmail ripanilucas@gmail.com e Outlook da Verso), com rascunhos de resposta e sem nenhum envio sem aprovação do Lucas.
+- Rotina "Triagem de e-mail (9h e 14h)": dias úteis, ~9h e ~14h (Gmail ripanilucas@gmail.com e Outlook da Verso), herdada do Inbox Closer (decisão 2 da Page Opera). Só rascunhos, nenhum envio sem aprovação do Lucas. Avisa o Lucas só quando há negócio/contratação ou proposta/parceria nova.
+- Primeira rodada (08/12, 14h): 18 e-mails novos no Gmail e 11 no Outlook, nenhum de negócio ou proposta; sem rascunho novo.
 
 ### Números
 
@@ -49,7 +50,7 @@ atualizado: 2026-12-08
 
 ## Próximos passos
 
-- Colocar em pé a rotina de triagem de e-mail herdada do Inbox Closer (dias úteis, ~9h e ~14h; rascunhos, sem envio).
+- Seguir o [[prompts/protocolo-segundo-cerebro|protocolo do segundo cérebro]]: registrar no Diário o trabalho relevante (reuniões, decisões, mudanças de rotina).
 - Registrar no ClickUp as datas de início do pipeline e as decisões das reuniões de 07/12 quando o Lucas responder.
 
 ## Ligações
