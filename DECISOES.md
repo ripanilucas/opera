@@ -4,6 +4,7 @@ Log de decisões, sempre com data. Mais recente no topo. Cada decisão nova entr
 
 ## 08/12/2026
 
+- **Frente Família (Oggy · App Villa Ripani) congelada e descongelada no mesmo dia** por pedido do Lucas, retomando as rotinas "Fechamento Casa Ripani" e "Varredura YouTube Casa Ripani". Ver [[Familia]].
 - **Inbox Closer fundido na Friday** (decisão 2 da Page Opera, decisão do Lucas em 08/12). A Friday assume a triagem de e-mail: dias úteis, ~9h e ~14h, no Gmail e no Outlook da Verso, deixando rascunhos de resposta. Nada é enviado sem aprovação do Lucas. Ver [[Friday]].
 - **ClickUp volta a ser o hub de tarefas** (decisão do Lucas em 08/12). O ClickUp (workspace 90171510839) é a fonte das tarefas; o [[TAREFAS]] deste repositório é o espelho sincronizado no Obsidian, com as mesmas informações. O Focus To-Do deixa de ser o fluxo de tarefas, e o [[TAREFAS]] deixa de ser a lista oficial. As 5 tarefas abertas do [[TAREFAS]] foram migradas para o ClickUp, atribuídas ao Lucas.
 - **Mapa da Orquestra criado.** Page "Orquestra" com 20 bots e 18 ferramentas, e 8 decisões de corte ou fusão. Ver [[ORQUESTRA]].
