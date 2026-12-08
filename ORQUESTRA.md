@@ -35,7 +35,7 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 | BAMBINI | BAMBINI | OG | ClickUp, Drive, ElevenLabs, Higgsfield | Nenhuma conhecida | ? (rastro local 07/09; OG gerou a Page BAMBINI em 29/11) | ? (dentro do Grok Bot) | Manter (frente ativa) |
 | Robert · BlackBoar | BlackBoar (Dominus) | OG | Miro (dono, precisa religar), ClickUp, Drive | Nenhuma conhecida | ? (OG-18 aberto: Miro VWM) | ? (dentro do Grok Bot) | Manter e religar o Miro |
 | Content Engine | Verso e marca pessoal | OG | X (via OG) | Seg, qua e sex 7h | 07/12 (Page atualizada) | ? (dentro do Grok Bot) | Manter: único dono de posts para X e LinkedIn |
-| Inbox Closer | Verso, MONEY, COMEX, GGX (caixas de e-mail) | OG | Gmail, Outlook (via Friday) | Dias úteis ~9h e ~14h | ? (sem rastro local) | ? (dentro do Grok Bot) | Fundir com Friday (dona das caixas de entrada) |
+| Inbox Closer (Arquivado) | Verso, MONEY, COMEX, GGX (caixas de e-mail) | OG | Gmail, Outlook (via Friday) | Dias úteis ~9h e ~14h (pedido para pausar em 08/12) | ? (sem rastro local) | R$ 0 | Arquivado (08/12); triagem com a Friday |
 | Jim · Law + Finance | Pessoal (finanças e jurídico) | OG | Drive, Gmail | Nenhuma conhecida | ? (sem rastro local) | ? (dentro do Grok Bot) | Manter (absorveu o Advogado) |
 | VERSO (DataVerso) | Verso (dados e KPIs) | Friday | Outlook, OneDrive, Teams | Nenhuma confirmada | 16/11 (rastro local) | ? (dentro do Grok Bot) | Decidir go ou no-go do piloto |
 | Scavenger | Transversal (cotações e contatos) | OG | ClickUp, Gmail, Drive (via OG) | Sob demanda | ? (sem rastro local) | ? (dentro do Grok Bot) | Manter (só roda quando chamado) |
@@ -73,7 +73,7 @@ Fonte: Page "Orquestra" do OG, atualizada em 08/12/2026. Estado atual incluído 
 | # | Decisão | Motivo em uma linha | Economia por mês | Situação |
 |---|---|---|---|---|
 | 1 | Fundir COMEX Growth, Copy, Site e Launch no Nawfal e arquivar os quatro | O Nawfal já absorveu as quatro funções desde 10/10 e nenhum dos quatro tem rastro depois de setembro. | R$ 0 direto; sai 4 itens da lista | Feito (08/12): Growth, Copy e Site arquivados; Launch inacessível ao OG |
-| 2 | Fundir o Inbox Closer na Friday | A Friday já é dona das caixas de entrada e do Outlook; dois bots triando o mesmo e-mail duplicam alerta. | R$ 0 direto; sai 1 bot | Em andamento (08/12): aguardando a Friday assumir a triagem |
+| 2 | Fundir o Inbox Closer na Friday | A Friday já é dona das caixas de entrada e do Outlook; dois bots triando o mesmo e-mail duplicam alerta. | R$ 0 direto; sai 1 bot | Feito (08/12): Friday assumiu a triagem (9h e 14h); Inbox Closer arquivado |
 | 3 | Claude Business é da empresa: fora do custo pessoal; só manter o mapa de quem usa | A conta é da Verso, VWM e Apuama, não do Lucas. | R$ 0 (pago pela empresa) | Feito (08/12) |
 | 4 | Cancelar o agentes.chat Personal | Lucas cancelou em 08/12; o plano segue ativo até 23/12 e não renova. | R$ 179,88 garantido | Feito (08/12) |
 | 5 | Claude Pro pessoal cancelado | Lucas confirmou o cancelamento em 08/12. | R$ 0 | Feito (08/12) |
