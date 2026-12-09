@@ -16,6 +16,7 @@ atualizado: 2026-12-08
 - [ ] **Definir fee no FIDC PegCard** · [[Verso]] · [[PegCard]] + [[Sublime]] + [[Iron Capital]] · dataroom recebido em 07/12, faltam itens 4 e 5 · ver [[2026-12-07 PegCard + Sublime]]
 - [ ] **Enviar a resposta corrigida ao [[Giuseppe Farelo]] (CGV) sem creme de leite** · [[COMEX-DVCA]] · [[Tirolez]] × [[CGV]] · ver [[2026-12-07 Tirolez + CGV alinhamento]]
 - [ ] **Datas de início do pipeline MONEY**: 93 deals abertos sem data; os 8 mais avançados: [[Clara Rosemblatt]] (proposta enviada 07/12), [[Giovanni Fiorentino]] (NDA da Wealth pendente), [[Luciano Sessim]], [[Tools for Commons]], [[Quando]], [[Artico Capital]], [[Mario Sessim]], [[Iggor Ramos]] · [[Friday]]
+- [ ] **Lead: [[Mãe de Marcelo Valente]] (MFO)** · [[VWM]] · indicada pelo [[Marcelo Valente]] na call de 09/12; proposta até 16/12 · [[2026-12-09 Call Marcelo Valente]]
 - [ ] **Visita à gestora com [[José Luiz]]** (janela 14–17/12, a confirmar no WhatsApp) · [[2026-11-25 José Luiz]]
 
 ### Prazos pessoais

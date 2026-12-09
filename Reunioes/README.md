@@ -9,6 +9,7 @@ Uma nota por reunião: `AAAA-MM-DD Assunto`. Modelo: [[Templates/Reuniao]]. Atas
 
 | Data | Reunião | Frente |
 |---|---|---|
+| 09/12 | [[2026-12-09 Call Marcelo Valente]] | [[VWM]] |
 | 07/12 | [[2026-12-07 Tirolez + CGV alinhamento]] | [[COMEX-DVCA]] |
 | 07/12 | [[2026-12-07 Reunião Consultoria Apuama]] | [[Apuama]] |
 | 07/12 | [[2026-12-07 PegCard + Sublime]] | [[Verso]] |

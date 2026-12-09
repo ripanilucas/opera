@@ -17,3 +17,4 @@ atualizado: 2026-12-08
 
 ## Histórico
 - 2026-11-17 · [[Palestras Patria Summit 2026]]
+- 2026-12-09 · [[2026-12-09 Call Marcelo Valente]] · citada (ver a ata).
