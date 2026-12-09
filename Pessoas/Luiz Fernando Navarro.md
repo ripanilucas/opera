@@ -21,3 +21,6 @@ atualizado: 2026-12-08
 
 ## Fontes
 - Briefings da Friday (26/11 e 08/12/2026)
+
+## Histórico
+- 2026-12-09 · [[2026-12-09]] · Almoço marcado para 12h às 14h (convite do Lucas, 08/12); sem resposta dele até as 05h. Papo Navarro de 10/12 agora às 10h30, presencial, com Kinley e Matheus Santiago (Outlook Verso).
