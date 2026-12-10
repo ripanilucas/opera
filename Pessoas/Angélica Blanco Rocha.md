@@ -20,3 +20,6 @@ atualizado: 2026-12-08
 
 ## Fontes
 - Briefing da Friday (26/11/2026)
+
+## Histórico
+- 2026-12-10 · [[2026-12-10]] · Café Angélica Blanco + VWM hoje às 9h, presencial, Sala 3, com [[Kinley]] (Outlook Verso). Objetivo a confirmar.
