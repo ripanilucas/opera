@@ -6,7 +6,7 @@ papel: a confirmar
 relacao: Reunião marcada com o Lucas (assunto a confirmar)
 frentes: []
 tags: [pessoa, a-confirmar]
-atualizado: 2026-12-11
+atualizado: 2026-12-13
 ---
 # Thiago Signori Barreiros
 
@@ -21,6 +21,7 @@ atualizado: 2026-12-11
 - [ ] Objetivo e desfecho da reunião de 11/12 · Lucas · 11/12.
 
 ## Histórico
+- 2026-12-13 · [[2026-12-11 Conversa Thiago Signori Barreiros]] · Gravação de 11/12 13h10 indica conversa de recrutamento para consultor da [[VWM]] (provável atuação na IG4; a confirmar). Desfecho pendente; retomada no ClickUp em 05/01/2027. Fonte: transcrição local.
 - 2026-12-11 · [[2026-12-11]] · Nota criada pelo OG a partir da agenda do Outlook Verso.
 
 ## Fontes
