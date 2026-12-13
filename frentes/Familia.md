@@ -3,7 +3,7 @@ tipo: frente
 status: ativa
 bot: "[[IA - Oggy]]"
 tags: [frente, familia]
-atualizado: 2026-12-08
+atualizado: 2026-12-13
 ---
 # Família
 
@@ -31,13 +31,14 @@ atualizado: 2026-12-08
 - O Lucas valida a Page e responde as 15 perguntas com um parente idoso.
 - Pedir a certidão de nascimento do Mauro e a da Elaine (avós maternos do Lucas são o maior buraco).
 - Ler, no navegador, as 10 ocorrências da Hemeroteca, e buscar no FamilySearch (com login) a chegada de Luigi e o registro de Enrico (n. 03/02/1886).
-- Rotina de domingo ("Weekly Dig", prompt 7) ainda não criada: nada entra na árvore sem o sim do Lucas.
+- Rotina de domingo "Árvore Ripani: beco sem saída de domingo" criada em 08/12/2026 (domingos ~10h): pesquisa o beco sem saída mais antigo; nada entra na árvore sem o sim do Lucas. Em 13/12/2026 pesquisou Gaetano Ripani e Teresa Giannini: nada novo.
 
 ## Rotinas
 
 - "Fechamento Casa Ripani" (dia 1, 8h48): ativa.
 - "Varredura YouTube Casa Ripani" (dias 24–31, 9h33): ativa.
 - "YouTube Casa Ripani domingo": pausada.
+- "Árvore Ripani: beco sem saída de domingo" (domingos ~10h): ativa.
 
 ## Regras
 
