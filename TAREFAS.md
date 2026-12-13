@@ -3,7 +3,7 @@
 > [!info] Espelho do ClickUp
 > Espelho do ClickUp, sincronizado automaticamente. Pode marcar [x] ou adicionar linha sem link aqui; a sincronização leva para o ClickUp.
 
-Fonte: ClickUp, workspace 90171510839, tarefas atribuídas ao Lucas (user 55063614). Última sincronização: 09/12/2026.
+Fonte: ClickUp, workspace 90171510839, tarefas atribuídas ao Lucas (user 55063614). Última sincronização: 13/12/2026.
 
 Formato: plugin Obsidian Tasks, `- [ ] nome #frente 📅 AAAA-MM-DD [ClickUp](url)`.
 
@@ -25,6 +25,12 @@ Formato: plugin Obsidian Tasks, `- [ ] nome #frente 📅 AAAA-MM-DD [ClickUp](ur
 - [ ] Cobrar Marcelo Valente: agenda com a mãe (MFO) #verso 📅 2026-12-14 [ClickUp](https://app.clickup.com/t/1dfkggwre32)
 - [ ] Preparar proposta VWM para a mãe do Marcelo #verso 📅 2026-12-16 [ClickUp](https://app.clickup.com/t/1dfkggwre34)
 - [ ] Definir fee no FIDC PegCard #verso 📅 2026-12-08 [ClickUp](https://app.clickup.com/t/1dfkggwr165)
+- [ ] Retomar conversa com Thiago (IG4) sobre vaga de consultor na VWM #verso 📅 2027-01-05 [ClickUp](https://app.clickup.com/t/1dfkggwrz8y)
+
+### DataVerso · DataVerso
+
+- [ ] Acompanhar 1ª versão dos dados institucionais DataVerso (álbum da copa / SharePoint) #dataverso 📅 2026-12-15 [ClickUp](https://app.clickup.com/t/1dfkggwrz8z)
+- [ ] Reunião DataVerso (alinhamento pós-entrega — 16h–17h) #dataverso 📅 2026-12-15 [ClickUp](https://app.clickup.com/t/1dfkggwrz90)
 
 ### BlackBoar (Dominus) · Operação / Dominus
 
