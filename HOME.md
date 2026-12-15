@@ -1,26 +1,33 @@
 ---
 tipo: home
 tags: [moc, home]
-atualizado: 2026-12-08
+atualizado: 2026-12-15
 ---
 # HOME · segundo cérebro do Lucas
 
 > [!tip] Como usar
 > Este é o painel. Cada frente tem o seu arquivo em `frentes/`; pessoas, empresas, reuniões e o diário estão ligados por links. Bots e IAs escrevem aqui seguindo o [[protocolo-segundo-cerebro]]. Mantra: *"Potential is not going to save you. Execution will."*
 
-**Hoje:** [[2026-12-08]] · **Ontem:** [[2026-12-07]] · **Linha do tempo:** [[Linha do tempo 2026]] · **Tarefas:** [[TAREFAS]] · **Decisões:** [[DECISOES]] · **Bots e ferramentas:** [[ORQUESTRA]] · [[Ferramentas-IA/README|Ferramentas de IA]]
+**Hoje:** [[2026-12-15]] · **Ontem:** [[2026-12-14]] · **Linha do tempo:** [[Linha do tempo 2026]] · **Tarefas:** [[TAREFAS]] · **Decisões:** [[DECISOES]] · **Bots e ferramentas:** [[ORQUESTRA]] · [[Ferramentas-IA/README|Ferramentas de IA]]
 
-## No prato agora (08/12/2026)
+## No prato agora (15/12/2026)
 
-### Dinheiro primeiro
-- [ ] **Definir fee no FIDC PegCard** · [[Verso]] · [[PegCard]] + [[Sublime]] + [[Iron Capital]] · dataroom recebido em 07/12, faltam itens 4 e 5 · ver [[2026-12-07 PegCard + Sublime]]
-- [ ] **Enviar a resposta corrigida ao [[Giuseppe Farelo]] (CGV) sem creme de leite** · [[COMEX-DVCA]] · [[Tirolez]] × [[CGV]] · ver [[2026-12-07 Tirolez + CGV alinhamento]]
-- [ ] **Datas de início do pipeline MONEY**: 93 deals abertos sem data; os 8 mais avançados: [[Clara Rosemblatt]] (proposta enviada 07/12), [[Giovanni Fiorentino]] (NDA da Wealth pendente), [[Luciano Sessim]], [[Tools for Commons]], [[Quando]], [[Artico Capital]], [[Mario Sessim]], [[Iggor Ramos]] · [[Friday]]
-- [ ] **Lead: [[Mãe de Marcelo Valente]] (MFO)** · [[VWM]] · indicada pelo [[Marcelo Valente]] na call de 09/12; proposta até 16/12 · [[2026-12-09 Call Marcelo Valente]]
-- [ ] **Visita à gestora com [[José Luiz]]** (janela 14–17/12, a confirmar no WhatsApp) · [[2026-11-25 José Luiz]]
+### Top 3 de hoje (Jornal de hoje)
+- [ ] **Até 10h15 · Resposta corrigida ao [[Giuseppe Farelo]] (CGV), sem creme de leite e com a sua comissão** · [[COMEX-DVCA]] · atrasada 7 dias · [ClickUp](https://app.clickup.com/t/1dfkggwr163)
+- [ ] **Até 15h · Fee do FIDC PegCard** · [[Verso]] · atrasada 7 dias · ⚠️ 15/12: [[Sublime]] ([[Kauê Kzan Teixeira]]) saiu, sem apetite para secundário nesse cheque; decidir outro investidor (ex.: famílias da [[VWM]]) ou encerrar · [ClickUp](https://app.clickup.com/t/1dfkggwr165)
+- [ ] **Até 16h · Fechar com o [[Marcelo Valente]] a data com a mãe e o retorno da Kalshi** (ele vai para Salvador em 16/12) · [[VWM]] · venceu 14/12 · [ClickUp](https://app.clickup.com/t/1dfkggwre32)
+
+### Agenda de hoje
+- 11h · Call Hineh ([[Arthur Bichmacher]]) · sair com proposta e prazo
+- 17h · [[Luciano Sessim]] (Lojas 1A99) · Verso
+
+### Dinheiro primeiro (fila)
+- [ ] **Proposta VWM para a [[Mãe de Marcelo Valente]]** até 16/12 · [[VWM]]
+- [ ] **Visita à gestora com [[José Luiz]]**: Alexandre ofereceu 15 ou 16/12, sem resposta · [[2026-11-25 José Luiz]]
+- [ ] **Datas de início do pipeline MONEY** · [[Friday]]
 
 ### Prazos pessoais
-- [ ] Cancelar Pierre Pro até 13/12 (vira R$ 38,99/mês em 14/12) · [[IA - Pierre Pro]]
+- [ ] Cancelar Pierre Pro: não cancelado, Google Play cobrou R$ 38,99 em 14/12 · [[IA - Pierre Pro]]
 - [ ] Voos GRU–Orlando 23/12/2026–17/01/2027, 5 passageiros, sem reserva · [[Otto-Horizon]] · [[Area - Viagens e mudanca]]
 - [ ] CASO CS X USA (pessoal, vencido desde 18/09) · [[TAREFAS]]
 - [ ] Reconectar o Miro (bloqueia Robert, Otto e o mapa de prospects da Friday) · [[IA - Miro]]
