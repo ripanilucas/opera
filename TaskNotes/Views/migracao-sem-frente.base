@@ -1,0 +1,13 @@
+filters:
+  and:
+    - file.hasTag("task")
+    - file.inFolder("TaskNotes/Tasks/Sem frente")
+views:
+  - type: table
+    name: Tarefas sem frente
+    order:
+      - file.name
+      - clickup_list
+      - status
+      - due
+      - clickup_url

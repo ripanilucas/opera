@@ -1,0 +1,28 @@
+filters:
+  and:
+    - file.hasTag("crm")
+    - file.hasTag("task")
+views:
+  - type: table
+    name: CRM por estágio
+    groupBy:
+      property: crm_stage
+      direction: ASC
+    order:
+      - file.name
+      - crm_pipeline
+      - crm_stage
+      - status
+      - priority
+      - due
+      - clickup_url
+  - type: table
+    name: CRM por lista
+    groupBy:
+      property: crm_pipeline
+      direction: ASC
+    order:
+      - file.name
+      - crm_stage
+      - due
+      - clickup_url

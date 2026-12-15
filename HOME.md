@@ -85,6 +85,10 @@ path includes TAREFAS
 group by heading
 ```
 
+## TaskNotes (migração de 15/12)
+- [[TaskNotes/Migracao ClickUp 2026-12-15|Migração ClickUp → TaskNotes]]: 256 notas de tarefa em `TaskNotes/Tasks/` por frente (251 do ClickUp, 5 do Focus To-Do que faltavam). O ClickUp continua intacto como espelho.
+- Views: [[TaskNotes/Views/crm-pipeline.base|CRM por estágio]] (98 deals) · [[TaskNotes/Views/migracao-sem-frente.base|Tarefas sem frente]]
+
 ## Fios abertos em pessoas, empresas e reuniões
 ```tasks
 not done
