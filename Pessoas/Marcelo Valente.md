@@ -39,6 +39,8 @@ atualizado: 2026-12-09
 - 2026-12-09 · [[2026-12-09]] · call marcada (Outlook Calendar).
 - 2026-12-09 · [[2026-12-09 Call Marcelo Valente]] · call realizada às 16h.
 
+- 2026-12-14 · [[2026-12-14 Call Dylan Marcelo Lucas]] · call com [[Dylan Gerstenhaber]] às 18h; Lucas encaminhou a oportunidade Kalshi (SPV, e-mail de 10/12). Cobrança da agenda com a mãe venceu no ClickUp em 14/12. Desfecho a confirmar.
+
 ## Fontes
 - Outlook Verso (e-mails de 09/07 e 21/07/2026; convite de 08/12/2026).
 - Notas do tl;dv da call de 09/12/2026: https://tldv.io/app/meetings/6b19a4f997fb330012345715
