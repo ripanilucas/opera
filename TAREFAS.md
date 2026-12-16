@@ -3,7 +3,7 @@
 > [!info] Espelho do ClickUp
 > Espelho do ClickUp, sincronizado automaticamente. Pode marcar [x] ou adicionar linha sem link aqui; a sincronização leva para o ClickUp.
 
-Fonte: ClickUp, workspace 90171510839, tarefas atribuídas ao Lucas (user 55063614). Última sincronização: 15/12/2026.
+Fonte: ClickUp, workspace 90171510839, tarefas atribuídas ao Lucas (user 55063614). Última sincronização: 16/12/2026.
 
 Formato: plugin Obsidian Tasks, `- [ ] nome #frente 📅 AAAA-MM-DD [ClickUp](url)`.
 
@@ -38,4 +38,3 @@ Formato: plugin Obsidian Tasks, `- [ ] nome #frente 📅 AAAA-MM-DD [ClickUp](ur
 
 ## Concluídas recentes
 
-- [x] Decidir as demais propostas da Orquestra (fusão COMEX no Nawfal, Inbox Closer na Friday, Muse 14 dias, congelar Otto/Wardu, piloto VERSO) [ClickUp](https://app.clickup.com/t/1dfkggwr166)
