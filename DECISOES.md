@@ -2,6 +2,10 @@
 
 Log de decisões, sempre com data. Mais recente no topo. Cada decisão nova entra aqui com a data e, se houver, o link da frente.
 
+## 17/12/2026
+
+- **Viagem de fim de ano 2026 cancelada; novo target é Roma no verão europeu de 2027** (pedido do Lucas em 17/12). Referência no Google Voos: GRU–FCO direto ITA (AZ679/AZ678), 24/06 a 15/07/2027, 5 passageiros (último alerta 14/12: R$ 35.133; mínima vista: R$ 31.718; alvo de alerta: abaixo de R$ 31.700 no direto). Rotina de Natal convertida para "Alerta Roma Verão 2027 (Jun–Jul)", alerta de Orlando pós-Ano Novo pausado e Radar LATAM Pass priorizado para Roma jun–jul/2027. Ver [[Otto-Horizon]] e [[Area - Viagens e mudanca]].
+
 ## 08/12/2026
 
 - **O `opera` vira o segundo cérebro do Lucas** (pedido do Lucas em 08/12: "não pare até o repo opera ter virado meu segundo cérebro" e "quero que tudo o que fazemos e as outras ferramentas de IA que tenho reflitam lá"). Nova estrutura tipo PARA: [[HOME]] (painel), `00-Inbox/` (com `IA-externas/`), `Pessoas/`, `Organizacoes/`, `Areas/`, `Recursos/`, `Reunioes/`, `Diario/`, `Ferramentas-IA/` e `Templates/`; `frentes/` segue como camada de projetos e os arquivos da raiz não mudam de lugar. Todo bot e ferramenta passa a seguir o [[protocolo-segundo-cerebro]]: linha no Diário do dia, decisões aqui, pessoas/organizações/reuniões atualizadas, frente própria em dia. Cada bot continua editando só a sua frente; Diário, Pessoas, Organizações, Reuniões, Recursos e Inbox são de todos (só acrescentar). Respostas de IAs externas entram em `00-Inbox/IA-externas/`. O OG leva o protocolo a cada bot.

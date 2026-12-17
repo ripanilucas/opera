@@ -3,7 +3,7 @@ tipo: frente
 status: ativa
 bot: "[[IA - Otto]]"
 tags: [frente, otto-horizon]
-atualizado: 2026-12-08
+atualizado: 2026-12-17
 ---
 # Otto · Horizon (EUA + Itália/Europa)
 
@@ -22,11 +22,13 @@ atualizado: 2026-12-08
 ## Viagens e milhas (mesmo bot)
 
 - Página: [Radar de Viagens · Milhas x Dinheiro](https://cursor.com/canvas/store-963b3a63-57e6-4af7-9219-2e874fc58d59/65f569cf-9c81-4977-b011-9e378467d58d)
-- Saldo LATAM Pass: 904.607 milhas (27/11).
-- Natal (23/12–13/01, 5 pessoas), referências: Roma ITA direto R$ 24.287; Miami AA direto R$ 27.413; Orlando 1 parada R$ 19.238 / direto R$ 39.567. Último visto 07–08/12: Roma R$ 25.493, Miami R$ 36.131, Orlando 1 parada R$ 23.942. Sem queda verificada.
-- Orlando pós-Ano Novo direto (prazo 31/01/2027): R$ 64–76 mil para 5; melhor achado 14/01–03/02 LATAM R$ 45.524.
-- Milhas: Orlando a partir de ~42 mil LATAM por trecho (alvo ≤50 mil), Lucas avisado em 27/11.
-- Rotinas de viagem ativas: Alerta Natal (dias úteis ~9h), Orlando pós-Ano Novo (dias úteis ~9h, até 31/01/2027), Radar LATAM Pass (dias úteis ~10h).
+- Saldo LATAM Pass: ~909.607 milhas (904.607 + 5.000 do Clube creditadas em 17/12/2026).
+- **Novo target (17/12/2026): Roma no verão europeu de 2027** (viagens de fim de 2026 / início de 2027 canceladas pelo Lucas).
+  - Voo observado no Google Voos (Gmail): GRU–FCO direto ITA (AZ679/AZ678), **24/06/2027–15/07/2027** (21 noites), 5 passageiros.
+  - Histórico no Gmail: mínima R$ 31.718 (citada em 22/11), R$ 32.265 (27/11), R$ 34.545 (22/11), último alerta 14/12 em **R$ 35.133** (≈ R$ 7.027/pessoa).
+  - Checagem ao vivo 17/12 (USD, Economy Light, 5 adultos): US$ 6.272,50 total (ITA direto 19h00–11h35+1 / 22h00–05h20+1).
+  - Alvo de alerta: abaixo de **R$ 31.700** total p/ 5 no direto (≈ R$ 6.340/pessoa), ou 1 parada curta (≤2h30) abaixo de R$ 26.000.
+- Rotinas de viagem: **Alerta Roma Verão 2027 (Jun–Jul)** ativa (dias úteis ~9h, até 24/06/2027); **Radar LATAM Pass** ativa (dias úteis ~10h, prioridade Roma jun–jul/2027); **Alerta Orlando pós-Ano Novo** pausada em 17/12.
 
 ## Próximos passos
 
