@@ -25,6 +25,7 @@ atualizado: 2026-12-08
 ## Histórico
 - 2026-10-29 · [[2026-10-29 Tirolez e CGV]]
 - 2026-12-07 · [[2026-12-07 Tirolez + CGV alinhamento]]
+- 2026-12-17 · [[2026-12-17]] · sem resposta do Lucas nem do Paulo Hegg ao e-mail de 10/12 (preços CFR, fichas e 5 produtos novos), conferido no Gmail às 05h.
 
 ## Fontes
 - Conversa do Nawfal (19/11 a 07/12)

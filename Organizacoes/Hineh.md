@@ -20,3 +20,4 @@ atualizado: 2026-12-08
 
 ## Histórico
 - 2026-12-02 · [[2026-12-02 Call Hineh]]
+- 2026-12-17 · [[2026-12-17 Call Hineh]] · call remarcada para 17/12 16h com [[Arthur Bichmacher]] e [[Luiza Bulus]] (Outlook Verso, 16/12).
