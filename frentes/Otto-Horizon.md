@@ -3,7 +3,7 @@ tipo: frente
 status: ativa
 bot: "[[IA - Otto]]"
 tags: [frente, otto-horizon]
-atualizado: 2026-12-17
+atualizado: 2026-12-18
 ---
 # Otto · Horizon (EUA + Itália/Europa)
 
@@ -27,7 +27,8 @@ atualizado: 2026-12-17
   - Voo observado no Google Voos (Gmail): GRU–FCO direto ITA (AZ679/AZ678), **24/06/2027–15/07/2027** (21 noites), 5 passageiros.
   - Histórico no Gmail: mínima R$ 31.718 (citada em 22/11), R$ 32.265 (27/11), R$ 34.545 (22/11), último alerta 14/12 em **R$ 35.133** (≈ R$ 7.027/pessoa).
   - Checagem ao vivo 17/12 (USD, Economy Light, 5 adultos): US$ 6.272,50 total (ITA direto 19h00–11h35+1 / 22h00–05h20+1).
-  - Alvo de alerta: abaixo de **R$ 31.700** total p/ 5 no direto (≈ R$ 6.340/pessoa), ou 1 parada curta (≤2h30) abaixo de R$ 26.000.
+  - **Prioridade LATAM (18/12/2026):** pelos ~909,6 mil pontos LATAM Pass (teto de ~181,9 mil milhas ida e volta por pessoa / ~91 mil por trecho para cobrir os 5). Checagem ao vivo 18/12 (BRL, 5 adultos): LATAM direto GRU–FCO em **R$ 34.774** (23/06–14/07) e **R$ 37.866** (24/06–15/07).
+  - Alvo de alerta: LATAM direto abaixo de **R$ 32.000** total p/ 5 (≈ R$ 6.400/pessoa), ITA direto abaixo de R$ 31.700 como benchmark, ou 1 parada curta (≤2h30) abaixo de R$ 26.000.
 - Rotinas de viagem: **Alerta Roma Verão 2027 (Jun–Jul)** ativa (dias úteis ~9h, até 24/06/2027); **Radar LATAM Pass** ativa (dias úteis ~10h, prioridade Roma jun–jul/2027); **Alerta Orlando pós-Ano Novo** pausada em 17/12.
 
 ## Próximos passos
