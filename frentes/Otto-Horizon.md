@@ -39,3 +39,8 @@ atualizado: 2026-12-18
 
 ## Ligações
 [[Area - Viagens e mudanca]] · [[LATAM Pass]] · [[Offshore e estrutura internacional]] · [[HOME]]
+
+### Baseline em pontos LATAM Pass — Roma Verão 2027 (18/12/2026)
+- **23/06–14/07/2027 (LATAM direto, Economy Light, 5 pax):** R$ 34.774 vs. **1.336.280 milhas + R$ 1.622,65** (267.256 milhas + R$ 324,53/pax; ~R$ 24,81/milheiro).
+- **24/06–15/07/2027 (LATAM direto, Economy Light, 5 pax):** R$ 37.866 vs. **1.430.320 milhas + R$ 1.622,65** (286.064 milhas + R$ 324,53/pax; ~R$ 25,34/milheiro).
+- **Regra ativa:** sempre reportar BRL + pontos LATAM Pass lado a lado. Alerta: < R$ 32.000 ou <= 180 mil milhas/pax RT.
