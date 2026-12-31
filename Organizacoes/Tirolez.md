@@ -3,7 +3,7 @@ tipo: organizacao
 categoria: parceiro
 status: ativo
 tags: [organizacao, parceiro]
-atualizado: 2026-12-08
+atualizado: 2026-12-31
 ---
 # Tirolez
 
@@ -28,6 +28,7 @@ atualizado: 2026-12-08
 - 2026-10-23 · [[2026-10-23 Tirolez e CGV]]
 - 2026-10-29 · [[2026-10-29 Tirolez e CGV]]
 - 2026-12-07 · [[2026-12-07 Tirolez + CGV alinhamento]]
+- 2026-12-30 · [[2026-12-30]] · [[Paulo Hegg]] afirmou que as fichas técnicas para a [[CGV]] já foram enviadas; recebimento a confirmar (https://mail.google.com/mail/u/0/#all/1a2c8e6fbe84e0e1).
 
 ## Links
 - Dashboard de demandas COMEX: https://cursor.com/canvas/store-963b3a63-57e6-4af7-9219-2e874fc58d59/c1535cbc-cb2c-4868-a349-e7679a73fb03

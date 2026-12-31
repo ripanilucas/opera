@@ -4,7 +4,7 @@ status: ativo
 organizacao: "[[CGV]]"
 relacao: "Comprador (buy side) no deal Tirolez × CGV."
 tags: [pessoa, comex]
-atualizado: 2026-12-08
+atualizado: 2026-12-31
 ---
 # Giuseppe Farelo
 
@@ -26,6 +26,7 @@ atualizado: 2026-12-08
 - 2026-10-29 · [[2026-10-29 Tirolez e CGV]]
 - 2026-12-07 · [[2026-12-07 Tirolez + CGV alinhamento]]
 - 2026-12-17 · [[2026-12-17]] · sem resposta do Lucas nem do Paulo Hegg ao e-mail de 10/12 (preços CFR, fichas e 5 produtos novos), conferido no Gmail às 05h.
+- 2026-12-31 · [[2026-12-31]] · Resposta do Lucas ainda pendente no Gmail e no Outlook; próximo passo é confirmar se ele recebeu as fichas técnicas que [[Paulo Hegg]] disse em 30/12 já ter enviado (https://app.clickup.com/t/1dfkggwr163).
 
 ## Fontes
 - Conversa do Nawfal (19/11 a 07/12)

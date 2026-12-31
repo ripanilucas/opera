@@ -4,7 +4,7 @@ status: ativo
 organizacao: "[[Tirolez]]"
 relacao: "Vendedor (sell side) no deal Tirolez × CGV."
 tags: [pessoa, comex]
-atualizado: 2026-12-08
+atualizado: 2026-12-31
 ---
 # Paulo Hegg
 
@@ -24,6 +24,7 @@ atualizado: 2026-12-08
 ## Histórico
 - 2026-10-20 · [[2026-10-20 Paulo Hegg Tirolez]]
 - 2026-12-07 · [[2026-12-07 Tirolez + CGV alinhamento]]
+- 2026-12-30 · [[2026-12-30]] · Lucas pediu às 11h30 as fichas técnicas para a [[CGV]]; Paulo respondeu às 18h41 que as fichas já foram enviadas e perguntou se o Lucas tem certeza de que a CGV não recebeu. Recebimento a confirmar com [[Giuseppe Farelo]] (https://mail.google.com/mail/u/0/#all/1a2c8e6fbe84e0e1).
 
 ## Fontes
 - Atas DVCA (Drive)
